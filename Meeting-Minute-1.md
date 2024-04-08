@@ -1,6 +1,6 @@
 **# Meeting Minutes**
 
-**## Date/Location:** 8th April 2024, Discord
+**Date/Location:** 8th April 2024, Discord
 Attendees: Ramiza Rahman Parsha (RRP), Tanvir Zaman (TZ), Hasan Mumtaz (HM), Lamia Kalim (LK)
 Start Time: 2:30 PM
 End Time: 5:30 PM
