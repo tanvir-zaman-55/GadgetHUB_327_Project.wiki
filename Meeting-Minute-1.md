@@ -6,11 +6,11 @@
 Start Time: 2:30 PM
 End Time: 5:30 PM
 
-**Decisions:**  
+# **Decisions:**  
 Programming Language: HTML, CSS, JavaScript (JS) selected for the project.  
 Framework: React.js selected as the framework for the project.  
 
-**Actions:**  
+# **Actions:**  
 Research about at least two coding standards.
 Identify at least one (preferably two) documentation tools.
 
