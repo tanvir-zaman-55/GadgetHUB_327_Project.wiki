@@ -1,4 +1,4 @@
-**Date/Location:** 20th-April-2024, Discord
+# **Date/Location:** 20th-April-2024, Discord
 
 **Information Updates/Reminders**  
 This weeks, we are going to work on a use case diagram, use case details and UI draft.
