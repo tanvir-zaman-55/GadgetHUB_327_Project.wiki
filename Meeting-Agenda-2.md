@@ -14,8 +14,8 @@ Decision about the Documentation Tool that the team will use in the project.
 
 Allocate two members to create Use case diagram. (Lamia Kalim & Hasan Mumtaz)
 
-Allocate two/three members to complete the use case details. (Tanvir Zaman & Ramiza Rahman Parsha)
+Allocate two members to complete the use case details. (Tanvir Zaman & Ramiza Rahman Parsha)
 
 Each member should come up with their UI (User Interface) draft.
 
-Allocate one/two member to design homepage UI (User Interface) draft. (Tanvir Zaman & Ramiza Rahman Parsha)
+Allocate two member to design homepage UI (User Interface) draft. (Tanvir Zaman & Ramiza Rahman Parsha)
