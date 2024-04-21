@@ -5,3 +5,6 @@
 ![Track Order](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/166415268/8e7d04fd-1430-49af-817a-40e163e92f4b)
 ![Rating](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/166415268/3abf8ffb-1dd3-481d-ac92-7180876ece30)
 
+![WishList](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/107210483/b0a3e335-0654-49ca-a5ee-43cc0b741066)
+![CheckOut](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/107210483/de7edf3f-b399-4799-96e8-2ef7e9d89ae5)
+
