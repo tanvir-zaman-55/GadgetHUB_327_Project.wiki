@@ -15,7 +15,7 @@ Start Time: 7.00pm End Time: 8.23pm
 |-------------------------------------------------------|---------------------------|--------------|
 | 1) Use Case Diagram                                   | LK, HM                    | 22/04/2024   |
 | 2) Use Case Details                                   | TZ, RRP                   | 22/04/2024   |
-| 3) Create a Draft UI design for "Home Page"    | RRP                     | 22/04/2024   |
+| 3) Create a Draft UI design for "Home Page"    | RRP, TZ                     | 22/04/2024   |
 | 4) Create a Draft UI design for “Product Search” Use Case     | TZ                       | 22/04/2024   |
 | 5) Create a Draft UI design for “Filter Products” Use Case    | TZ                       | 22/04/2024   |
 | 6) Create a Draft UI design for “Sell Product” Use Case | RRP                   | 22/04/2024   |
