@@ -17,7 +17,7 @@ Start Time: 7.00pm End Time: 8.23pm
 | 2) Use Case Details                                   | TZ, RRP                   | 22/04/2024   |
 | 3) Create a Draft UI design for “Product Search” Use Case     | TZ                       | 22/04/2024   |
 | 4) Create a Draft UI design for “Filter Products” Use Case    | TZ                       | 22/04/2024   |
-| 5) Create a Draft UI design for “Manage Product Listings” Use Case | RRP                   | 22/04/2024   |
+| 5) Create a Draft UI design for “Sell Product” Use Case | RRP                   | 22/04/2024   |
 | 6) Create a Draft UI design for “Cart Management” Use Case     | RRP                   | 22/04/2024   |
 | 7) Create a Draft UI design for “Checkout Process” Use Case    | LK                    | 22/04/2024   |
 | 8) Create a Draft UI design for “User Account Management” Use Case | LK                   | 22/04/2024   |
