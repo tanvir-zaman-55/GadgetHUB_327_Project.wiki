@@ -4,7 +4,7 @@ Start Time: 7.00pm End Time: 8.23pm
 
 ## Decisions  
 * Coding Standards (Sample format is uploaded in GitHub Wiki)  
-* Documentation tool “Docz” is selected for the project.  
+* Documentation tool “Storybook” is selected for the project.  
 
 ## Actions  
 * Complete Use case diagram.  
