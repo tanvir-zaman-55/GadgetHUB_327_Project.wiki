@@ -11,8 +11,8 @@ Complete coding for each function
 |-------------------------------------------------------|---------------------------|--------------|
 | 1) Coding for “Product Search” function     | TZ                       | 23/05/2024   |
 | 2)  Coding for “Filter Products” function   | TZ                       | 23/05/2024   |
-| 3) Coding for “Sell Product” function | RRP                   | 23/05/2024   |
-| 4)  Coding for “Add to Cart” function     | RRP                   | 23/05/2024   |
+| 3) Coding for “Manage Product Listings” function | RRP                   | 23/05/2024   |
+| 4)  Coding for "Cart Management” function     | RRP                   | 23/05/2024   |
 | 5) Coding for  “Checkout Process” function    | LK                    | 23/05/2024   |
 | 6) Coding for  “User Account Management” function | LK                   | 23/05/2024   |
 | 7)  Coding for “Wishlist Management” function  | HM                   | 23/05/2024   |
