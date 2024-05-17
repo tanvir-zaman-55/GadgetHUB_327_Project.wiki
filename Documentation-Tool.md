@@ -93,3 +93,32 @@ Point.prototype.distanceTo = function(point) {
     var dy = this.y - point.y;
     return Math.sqrt(dx * dx + dy * dy);
 };
+```
+## Storybook for ReactJS
+
+Storybook is an essential tool for developing UI components in ReactJS. It allows us to build and showcase components in isolation, making it easier to iterate and test different states and variations. Additionally, Storybook serves as living documentation, providing a visual representation of each component's usage and behavior.
+
+### Example for React Component
+
+```jsx
+import React from 'react';
+import Button from './Button';
+
+export default {
+  title: 'Button',
+  component: Button,
+};
+
+const Template = (args) => <Button {...args} />;
+
+export const Primary = Template.bind({});
+Primary.args = {
+  primary: true,
+  label: 'Primary Button',
+};
+
+export const Secondary = Template.bind({});
+Secondary.args = {
+  primary: false,
+  label: 'Secondary Button',
+};
