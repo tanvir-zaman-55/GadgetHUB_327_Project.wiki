@@ -1,2 +1,3 @@
 **Use Case Diagram**
-![Use Case Diagram](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/166415268/66fb3aeb-226c-4530-aaea-973cae9e17d4)
+
+![GadgetHub-Use Case Diagram (2)](https://github.com/tanvir-zaman-55/GadgetHUB_327_Project/assets/107210483/23e489b9-8b12-4780-8554-84a99688b539)
