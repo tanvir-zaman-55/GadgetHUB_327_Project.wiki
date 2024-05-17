@@ -1,34 +1,95 @@
-# Documentation Tool:Storybook
+# Documentation Tools 
 
-Welcome to the documentation for [Storybook](https://storybook.js.org/), a development environment for UI components. In this guide, you'll find everything you need to know to get started with Storybook and make the most out of it in your projects.
+This page outlines the documentation tools utilized in this project to maintain clear and comprehensive documentation for CSS, HTML, and JavaScript code.
 
-## Table of Contents
+## Inline Documentation for CSS and HTML
 
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Getting Started](#getting-started)
-4. [Configuration](#configuration)
-5. [Resources](#resources)
+For CSS and HTML, we use inline documentation to keep comments and explanations close to the code they describe. This helps developers quickly understand the purpose and functionality of the styles and markup.
 
-## Introduction
+### Example for CSS
 
-Storybook is a powerful tool for developing UI components in isolation. It helps you build, document, and test UI components in an isolated environment. Whether you're working on a small project or a large-scale application, Storybook can streamline your development process and improve collaboration among team members.
+```css
+/* Main container style */
+.container {
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: center;    /* Center content vertically */
+    height: 100vh;          /* Full viewport height */
+    background-color: #f0f0f0; /* Light grey background */
+}
 
-## Installation
+/* Button style */
+.button {
+    padding: 10px 20px; /* Top-bottom and left-right padding */
+    font-size: 16px;    /* Font size */
+    color: #fff;        /* White text color */
+    background-color: #007bff; /* Blue background */
+    border: none;       /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;    /* Pointer cursor on hover */
+}
 
-To install Storybook in your project, you can follow the instructions provided in the [official documentation](https://storybook.js.org/docs/react/get-started/install). Storybook supports multiple frameworks such as React, Vue, Angular, and more.
+.button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
 
-## Getting Started
+```
+### Example for HTML
 
-Once you've installed Storybook, you can start developing your UI components by writing stories. Stories are individual components or pages of your application that you want to showcase and test in Storybook. To create your first story, refer to the [Getting Started guide](https://storybook.js.org/docs/react/get-started/introduction).
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Project</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main container -->
+    <div class="container">
+        <!-- Clickable button -->
+        <button class="button">Click Me</button>
+    </div>
+</body>
+</html>
 
-## Configuration
+```
+## JSDoc for JavaScript
 
-Storybook offers extensive configuration options to customize your development environment according to your project's requirements. You can configure various settings such as webpack, babel, and more. For detailed configuration options, check out the [Configuration documentation](https://storybook.js.org/docs/react/configure/overview).
+For documenting JavaScript, we use JSDoc, a markup language used to annotate JavaScript code. It helps generate comprehensive and organized documentation from the comments in the code.
 
-## Resources
+### Example: JavaScript with JSDoc
 
-- [Storybook Documentation](https://storybook.js.org/docs/react/get-started/introduction)
-- [Storybook GitHub Repository](https://github.com/storybookjs/storybook)
+```javascript
+/**
+ * Represents a point in 2D space.
+ * @constructor
+ * @param {number} x - The x-coordinate of the point.
+ * @param {number} y - The y-coordinate of the point.
+ */
+function Point(x, y) {
+    /**
+     * The x-coordinate of the point.
+     * @type {number}
+     */
+    this.x = x;
 
----
+    /**
+     * The y-coordinate of the point.
+     * @type {number}
+     */
+    this.y = y;
+}
+
+/**
+ * Calculates the distance from this point to another point.
+ * @param {Point} point - Another point to calculate the distance to.
+ * @returns {number} The distance between the two points.
+ */
+Point.prototype.distanceTo = function(point) {
+    var dx = this.x - point.x;
+    var dy = this.y - point.y;
+    return Math.sqrt(dx * dx + dy * dy);
+};
