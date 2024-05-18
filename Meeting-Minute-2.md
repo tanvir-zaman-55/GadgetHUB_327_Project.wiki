@@ -24,3 +24,4 @@ Start Time: 7.00pm End Time: 8.23pm
 | 9) Create a Draft UI design for “User Account Management” Use Case | LK                   | 22/04/2024   |
 | 10) Create a Draft UI design for “Wishlist Management” Use Case  | HM                   | 22/04/2024   |
 | 11) Create a Draft UI design for “Product Ratings and Reviews” Use Case | HM              | 22/04/2024   |
+| 12) Class Diagram                                   | LK, HM                    | 22/04/2024   |
